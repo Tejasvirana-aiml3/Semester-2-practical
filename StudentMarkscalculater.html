@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>STUDENT MARKS CALCULATER</title>
+      
+        <style>
+           body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h2 {
+            color: #2E86C1;
+        }
+        p {
+            font-size: 16px;
+        }
+
+        </style>
+    </head>
+</html>
+<h1>STUDENT MARKS CALCULATER</h1>
+<script>
+    let num = prompt("Enter no. of subjects");
+    let total = 0; 
+
+    for (let i = 1; i <= num; i++) {
+        let marks = prompt("Enter marks for subject " + i);
+        total = total + Number(marks);
+    }
+
+    let average = total / num;
+
+    
+    let grade;
+    let result;
+
+     if (average >= 90) {
+        grade = "A";
+    } else if (average >= 75) {
+        grade = "B";
+    } else if (average >= 50) {
+        grade = "C";
+    } else {
+        grade = "D";
+    }
+
+    result = (average >= 50) ? "Pass" : "Fail";
+
+    
+    document.write("<h2>Results:</h2>");
+    document.write("Total Marks: " + total + "<br>");
+    document.write("Average Marks: " + average + "<br>");
+    document.write("Grade: " + grade + "<br>");
+    document.write("Result: " + result + "<br>");
+</script>
+
+</script>
